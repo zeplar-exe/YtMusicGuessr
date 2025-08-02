@@ -1,0 +1,45 @@
+<div id="ytmg-menu" style="
+        position: fixed; top: 0; left: 0; 
+        background-color: white; 
+        width: 100vw; height: 100vh; 
+        z-index: 100000;">
+    <button id="ytmg-close">CLOSE</button>
+    <button>Start Guessing</button>
+
+    <form>
+        <label>Show song year</label>
+        <input id="ytmg-show-year" checked type="checkbox"></input>
+        <label>Show song length</label>
+        <input id="ytmg-show-length" checked type="checkbox"></input>
+        <label>Show song album</label>
+        <input id="ytmg-show-album" checked type="checkbox"></input>
+        <label>Show song artist</label>
+        <input id="ytmg-show-artist" checked type="checkbox"></input>
+        <label>Gradual clues</label>
+        <input id="ytmg-gradual-clues" checked type="checkbox"></input>
+        <label>Maximum choices</label>
+        <input id="ytmg-max-choices" min="2" value="6" type="number"></input>
+        <label>Maximum guesses</label>
+        <input id="ytmg-max-guesses" min="1" value="3" type="number"></input>
+        <label>Time limit (seconds)</label>
+        <input id="ytmg-time-limit" min="1" value="15" type="number"></input>
+    </form>
+
+    <div id="ytmg-game-container">
+        <div id="ytmg-clock"></div>
+        <div style="display: grid;">
+            <template>
+                <button class="ytmg-guess-cell">
+                    <img></img>
+                    <span></span>
+                </button>
+            </template>
+        </div>
+    </div>
+
+    <a href="//github.com/zeplar-exe/ytmusicguessr">See this project on GitHub</a>
+    <div>
+        Credits:
+        <div>zeplar-exe</div>
+    </div>
+</div>

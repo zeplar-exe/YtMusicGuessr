@@ -5,7 +5,7 @@ const fs = require('fs')
 const webpack = require('webpack');
 
 const tmHeader = fs.readFileSync('./src/header.txt', 'utf8')
-                   .replace("{BundleFileUrl}", process.env.BuildFilePath)
+  .replace("{BundleFileUrl}", process.env.BuildFilePath)
 
 module.exports = {
   entry: './src/main.js',
@@ -16,7 +16,7 @@ module.exports = {
   plugins: [
     new webpack.BannerPlugin({
       banner: tmHeader,
-      raw: true,  
+      raw: true,
       entryOnly: true,
     }),
   ],
